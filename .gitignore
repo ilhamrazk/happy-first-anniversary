@@ -1,0 +1,13 @@
+# file sumber asli (sudah disalin & dirapikan ke assets/)
+image/
+song/
+
+# catatan pribadi, tidak ikut di-deploy
+text wa.txt
+prompt.txt
+
+# misc
+.vercel
+node_modules/
+.DS_Store
+Thumbs.db

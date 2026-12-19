@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Happy First Anniversary, Sayang ♡</title>
+  <meta name="description" content="Satu tahun kita: kumpulan memori, satu lagu, dan sepucuk surat." />
+  <meta name="theme-color" content="#f4ece1" />
+  <meta property="og:title" content="Happy First Anniversary ♡" />
+  <meta property="og:description" content="Satu tahun kita: kumpulan memori, satu lagu, dan sepucuk surat." />
+  <meta property="og:image" content="/assets/photos/thumb/87.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preload" as="image" href="assets/photos/thumb/80.jpg" />
+</head>
+<body class="is-locked">
+  <div class="grain" aria-hidden="true"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <audio id="song" src="assets/audio/until-i-found-you.m4a" preload="auto" loop></audio>
+
+  <!-- ============ INTRO / ENVELOPE ============ -->
+  <section class="intro" id="intro">
+    <div class="intro__inner">
+      <p class="eyebrow">ada sesuatu kecil buat kamu</p>
+      <h2 class="intro__title">Untuk <em>kamu</em>, sayangku</h2>
+
+      <button class="envelope" id="openBtn" type="button" aria-label="Buka amplop">
+        <span class="envelope__back"></span>
+        <span class="envelope__letter">
+          <img src="assets/photos/thumb/80.jpg" alt="" />
+          <span class="envelope__note">one year of us ♡</span>
+        </span>
+        <span class="envelope__pocket"></span>
+        <span class="envelope__flap"></span>
+        <span class="envelope__seal">♡</span>
+      </button>
+
+      <p class="intro__hint">ketuk amplopnya &middot; nyalakan suaranya 🎧</p>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <header class="hero" id="top">
+      <div class="hero__text">
+        <p class="eyebrow reveal">chapter one &middot; 365 days of us</p>
+        <h1 class="hero__title reveal">
+          <span class="script">Happy</span>
+          <span class="serif">First</span>
+          <span class="serif serif--italic">Anniversary</span>
+        </h1>
+        <p class="hero__sub reveal">Satu tahun, ratusan cerita, puluhan burger,<br />dan satu orang yang selalu terasa seperti rumah.</p>
+        <a href="#song-section" class="btn reveal">
+          <span>putar lagu kita</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+        </a>
+      </div>
+
+      <div class="hero__collage" id="heroCollage">
+        <figure class="polaroid polaroid--hero p1" data-open="76">
+          <img src="assets/photos/thumb/76.jpg" alt="Kita berdua" />
+          <figcaption>my favorite person</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--hero p2" data-open="87">
+          <img src="assets/photos/thumb/87.jpg" alt="Kita berdua saat Natal" />
+          <figcaption>us, always</figcaption>
+        </figure>
+        <figure class="polaroid polaroid--hero p3" data-open="11">
+          <img src="assets/photos/thumb/11.jpg" alt="Selfie berdua" />
+          <figcaption>day one-ish</figcaption>
+        </figure>
+        <span class="doodle doodle--heart" aria-hidden="true">♡</span>
+        <span class="doodle doodle--star" aria-hidden="true">✦</span>
+      </div>
+
+      <a href="#strip" class="scroll-cue" aria-label="Scroll ke bawah">
+        <span>scroll</span>
+        <i></i>
+      </a>
+    </header>
+
+    <!-- ============ FILM STRIP ============ -->
+    <section class="strip" id="strip" aria-label="Film strip foto">
+      <div class="strip__row" data-dir="left"></div>
+      <div class="strip__row" data-dir="right"></div>
+    </section>
+
+    <!-- ============ QUOTE ============ -->
+    <section class="quote">
+      <p class="quote__mark reveal" aria-hidden="true">&ldquo;</p>
+      <blockquote class="reveal">
+        Aku nggak pernah nyangka satu tahun bisa terasa secepat ini,
+        dan sekaligus seberharga ini.
+      </blockquote>
+      <p class="quote__by reveal"><span class="script">until I found you</span></p>
+    </section>
+
+    <!-- ============ CHAPTERS ============ -->
+    <section class="chapters" id="chapters">
+      <article class="chapter">
+        <div class="chapter__text">
+          <p class="chapter__num reveal">01</p>
+          <h2 class="chapter__title reveal">Awal dari <em>kita</em></h2>
+          <p class="chapter__script reveal">where it all began</p>
+          <p class="chapter__body reveal">Semuanya dimulai dengan sederhana: makan malam, obrolan yang nggak ada habisnya, dan foto-foto yang waktu itu kelihatan biasa saja. Ternyata justru itu yang sekarang jadi kenangan paling berharga.</p>
+        </div>
+        <div class="chapter__photos" data-photos="01:first fancy dinner,03:pizza & you,07:dressed up for us,05:our concert night,02:that smile tho,06:a day to remember"></div>
+      </article>
+
+      <article class="chapter chapter--flip">
+        <div class="chapter__text">
+          <p class="chapter__num reveal">02</p>
+          <h2 class="chapter__title reveal">Burger, fries <em>&amp;&nbsp;you</em></h2>
+          <p class="chapter__script reveal">my forever food buddy</p>
+          <p class="chapter__body reveal">Kalau dihitung, mungkin setengah tahun ini isinya cuma keliling nyobain burger dari satu tempat ke tempat lain. Tapi jujur, semuanya terasa enak karena makannya bareng kamu.</p>
+        </div>
+        <div class="chapter__photos" data-photos="31:burger date no. ∞,56:patty pals ♡,64:happy tummy,53:worth every bite,19:another day another burger,63:my date, apparently"></div>
+      </article>
+
+      <article class="chapter">
+        <div class="chapter__text">
+          <p class="chapter__num reveal">03</p>
+          <h2 class="chapter__title reveal">Muka-muka <em>random</em></h2>
+          <p class="chapter__script reveal">only I get to see these</p>
+          <p class="chapter__body reveal">Muka bantal, masker hijau, dan ekspresi-ekspresi aneh yang cuma boleh dilihat aku. Diam-diam ini koleksi foto favoritku.</p>
+        </div>
+        <div class="chapter__photos" data-photos="37:spa day, kind of,08:bed hair,50:sleepy head,16:iced coffee mood,52:caught in 4k,70:cutie"></div>
+      </article>
+
+      <article class="chapter chapter--flip">
+        <div class="chapter__text">
+          <p class="chapter__num reveal">04</p>
+          <h2 class="chapter__title reveal">Kamu <em>&amp;</em> aku</h2>
+          <p class="chapter__script reveal">every frame, us</p>
+          <p class="chapter__body reveal">Dari selfie yang miring sampai foto yang agak blur, di setiap frame selalu ada kita. Dan aku mau terus nambahin foto ke koleksi ini, sama kamu.</p>
+        </div>
+        <div class="chapter__photos" data-photos="13:double trouble,45:grin,76:cozy,36:us after work,79:silly us,60:red light, you & me"></div>
+      </article>
+
+      <article class="chapter">
+        <div class="chapter__text">
+          <p class="chapter__num reveal">05</p>
+          <h2 class="chapter__title reveal">Desember <em>kita</em></h2>
+          <p class="chapter__script reveal">one year later</p>
+          <p class="chapter__body reveal">Setahun berlalu, dan aku masih jatuh cinta sama hal yang sama: cara kamu senyum dari seberang meja. Selamat satu tahun, sayang.</p>
+        </div>
+        <div class="chapter__photos" data-photos="87:merry & bright,85:candlelight dinner,88:pretty as always,73:make a wish,78:christmas walk,83:us, one year in"></div>
+      </article>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="numbers">
+      <p class="eyebrow reveal">our year in numbers</p>
+      <div class="numbers__grid">
+        <div class="stat reveal"><span class="stat__n" data-count="365">0</span><span class="stat__l">hari bersama</span></div>
+        <div class="stat reveal"><span class="stat__n" data-count="89">0</span><span class="stat__l">foto di sini</span></div>
+        <div class="stat reveal"><span class="stat__n">∞</span><span class="stat__l">burger dimakan</span></div>
+        <div class="stat reveal"><span class="stat__n" data-count="1">0</span><span class="stat__l">lagu kita</span></div>
+      </div>
+    </section>
+
+    <!-- ============ OUR SONG ============ -->
+    <section class="song" id="song-section">
+      <div class="turntable reveal" id="turntable">
+        <div class="turntable__base">
+          <div class="record">
+            <div class="record__label"><img src="assets/photos/thumb/87.jpg" alt="" /></div>
+          </div>
+          <div class="tonearm"><span></span></div>
+        </div>
+      </div>
+      <div class="song__info">
+        <p class="eyebrow reveal">now playing &middot; our song</p>
+        <h2 class="song__title reveal">Until I Found You</h2>
+        <p class="song__artist reveal">Stephen Sanchez</p>
+        <div class="song__controls reveal">
+          <button class="play-btn" id="bigPlay" type="button" aria-label="Putar / jeda">
+            <svg class="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            <svg class="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+          <div class="progress">
+            <div class="progress__bar" id="progressBar"><span id="progressFill"></span></div>
+            <div class="progress__time"><span id="tCur">0:00</span><span id="tDur">0:00</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="section-head">
+        <p class="eyebrow reveal">the whole album</p>
+        <h2 class="section-title reveal">Semua <em>memori</em> kita</h2>
+        <p class="section-sub reveal">89 momen kecil yang bikin satu tahun ini terasa penuh. Ketuk fotonya buat lihat lebih dekat.</p>
+      </div>
+      <div class="masonry" id="masonry"></div>
+    </section>
+
+    <!-- ============ LETTER ============ -->
+    <section class="letter-wrap" id="letter">
+      <div class="letter reveal">
+        <span class="letter__tape" aria-hidden="true"></span>
+        <p class="letter__date">for you, on our first anniversary</p>
+        <div class="letter__body">
+          <p>Sayang,</p>
+          <p>Nggak kerasa ya, udah satu tahun. Rasanya baru kemarin kita masih canggung-canggungan, sekarang kamu udah jadi orang pertama yang pengen aku kabarin setiap ada apa-apa.</p>
+          <p>Makasih udah sabar, udah mau diajak nyobain burger ke mana-mana, udah ketawa sama jokes-ku yang garing, dan udah tetap milih aku di hari-hari yang nggak gampang.</p>
+          <p>Aku nggak tahu ke depannya bakal kayak gimana, tapi aku tahu satu hal: aku mau terus jalan bareng kamu. Ini baru bab pertama, dan masih banyak halaman yang pengen aku tulis sama kamu.</p>
+          <p>Happy first anniversary. I love you, today and every day after.</p>
+        </div>
+        <p class="letter__sign">yours, always ♡</p>
+      </div>
+    </section>
+
+    <!-- ============ ENDING ============ -->
+    <footer class="ending">
+      <p class="script ending__script reveal">here's to</p>
+      <h2 class="ending__title reveal">many more <em>years</em></h2>
+      <p class="ending__sub reveal">Chapter two, here we come.</p>
+      <button class="btn btn--ghost reveal" id="replayBtn" type="button">kembali ke awal ↑</button>
+      <p class="ending__made">made with love, only for you</p>
+    </footer>
+  </main>
+
+  <!-- ============ MINI PLAYER ============ -->
+  <div class="mini" id="mini" aria-label="Pemutar musik">
+    <button class="mini__disc" id="miniPlay" type="button" aria-label="Putar / jeda">
+      <span class="mini__vinyl"><img src="assets/photos/thumb/87.jpg" alt="" /></span>
+      <svg class="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+      <svg class="i-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </button>
+    <div class="mini__meta">
+      <span class="mini__title">Until I Found You</span>
+      <span class="mini__artist">Stephen Sanchez</span>
+    </div>
+    <div class="mini__eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto" hidden>
+    <button class="lb__close" id="lbClose" type="button" aria-label="Tutup">×</button>
+    <button class="lb__nav lb__prev" id="lbPrev" type="button" aria-label="Sebelumnya">‹</button>
+    <figure class="lb__figure">
+      <img id="lbImg" alt="" />
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+    <button class="lb__nav lb__next" id="lbNext" type="button" aria-label="Berikutnya">›</button>
+  </div>
+
+  <script src="js/photos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
